@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Sports Tournament 2024</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="hero-section">
+            <div class="hero-bg"></div>
+            <nav class="navbar">
+                <div class="logo">
+                    <h2>CYBER<span>SPORTS</span></h2>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tournament">Tournament</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="#stats">Statistics</a></li>
+                    <li><a href="#register">Register</a></li>
+                </ul>
+            </nav>
+            
+            <div class="hero-content">
+                <h1 class="glitch-text">CYBER SPORTS TOURNAMENT 2024</h1>
+                <p class="hero-subtitle">The Ultimate Gaming Championship</p>
+                <div class="tournament-dates">
+                    <div class="date-box">
+                        <i class="icon-calendar"></i>
+                        <span>March 15-17, 2024</span>
+                    </div>
+                    <div class="location-box">
+                        <i class="icon-location"></i>
+                        <span>Tashkent, Uzbekistan</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToRegister()">
+                    Register Now
+                    <span class="button-glow"></span>
+                </button>
+            </div>
+        </header>
+
+        <section id="tournament" class="tournament-section">
+            <div class="section-header">
+                <h2 class="section-title">Tournament Information</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="tournament-details">
+                <div class="detail-tabs">
+                    <button class="tab-btn active" onclick="showTab('overview')">Overview</button>
+                    <button class="tab-btn" onclick="showTab('schedule')">Schedule</button>
+                    <button class="tab-btn" onclick="showTab('rules')">Rules</button>
+                    <button class="tab-btn" onclick="showTab('prizes')">Prizes</button>
+                </div>
+                
+                <div id="overview" class="tab-content active">
+                    <div class="tournament-grid">
+                        <div class="tournament-card">
+                            <div class="card-icon">🏆</div>
+                            <h3>Prize Pool</h3>
+                            <p class="prize-amount">$50,000</p>
+                            <p>Total prize distribution across all games</p>
+                            <div class="prize-breakdown-mini">
+                                <span>🥇 1st: $20,000</span>
+                                <span>🥈 2nd: $15,000</span>
+                                <span>🥉 3rd: $10,000</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tournament-card">
+                            <div class="card-icon">👥</div>
+                            <h3>Participants</h3>
+                            <p class="participant-count">256</p>
+                            <p>Maximum players allowed</p>
+                            <div class="participant-stats">
+                                <span>📊 75% Registered</span>
+                                <span>🌍 15 Countries</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tournament-card">
+                            <div class="card-icon">🎮</div>
+                            <h3>Games</h3>
+                            <p class="games-count">5</p>
+                            <p>Different gaming titles</p>
+                            <div class="games-list-mini">
+                                <span>📱 PUBG Mobile</span>
+                                <span>💻 CS2</span>
+                                <span>⚔️ Valorant</span>
+                            </div>
+                        </div>
+                        
+                        <div class="tournament-card">
+                            <div class="card-icon">⏰</div>
+                            <h3>Duration</h3>
+                            <p class="duration">3 Days</p>
+                            <p>Non-stop gaming action</p>
+                            <div class="duration-details">
+                                <span>📅 March 15-17</span>
+                                <span>🕐 9:00 - 23:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="additional-info">
+                        <div class="info-card">
+                            <h3>🏟️ Venue Information</h3>
+                            <p><strong>Location:</strong> Tashkent, Uzbekistan - Central Esports Arena</p>
+                            <p><strong>Address:</strong> 1000+ Seats, 5G WiFi, Professional Gaming Setup</p>
+                            <p><strong>Facilities:</strong> Restaurant, Streaming Studio, Player Lounge</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3>📺 Live Streaming</h3>
+                            <p><strong>Platforms:</strong> Twitch, YouTube, Facebook Gaming</p>
+                            <p><strong>Commentators:</strong> Professional Casters in 3 Languages</p>
+                            <p><strong>Viewers:</strong> Expected 100,000+ Live Viewers</p>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3>🎯 Tournament Format</h3>
+                            <p><strong>Group Stage:</strong> Round Robin, Best of 3</p>
+                            <p><strong>Playoffs:</strong> Single Elimination, Best of 5</p>
+                            <p><strong>Grand Finals:</strong> Best of 7, Live Audience</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="schedule" class="tab-content">
+                    <div class="schedule-timeline">
+                        <div class="day-schedule">
+                            <h3>Day 1 - March 15 (Group Stage)</h3>
+                            <div class="schedule-items">
+                                <div class="schedule-item">
+                                    <span class="time">09:00</span>
+                                    <span class="event">Opening Ceremony</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">10:00</span>
+                                    <span class="event">PUBG Mobile Groups A & B</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">14:00</span>
+                                    <span class="event">CS2 Groups A & B</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">18:00</span>
+                                    <span class="event">Valorant Groups A & B</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">21:00</span>
+                                    <span class="event">Day 1 Highlights Show</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-schedule">
+                            <h3>Day 2 - March 16 (Quarter/Semi Finals)</h3>
+                            <div class="schedule-items">
+                                <div class="schedule-item">
+                                    <span class="time">09:00</span>
+                                    <span class="event">PUBG Mobile Quarter Finals</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">12:00</span>
+                                    <span class="event">CS2 Quarter Finals</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">15:00</span>
+                                    <span class="event">Valorant Semi Finals</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">18:00</span>
+                                    <span class="event">LoL & Dota 2 Semifinals</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">21:00</span>
+                                    <span class="event">Player Meet & Greet</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="day-schedule">
+                            <h3>Day 3 - March 17 (Grand Finals)</h3>
+                            <div class="schedule-items">
+                                <div class="schedule-item">
+                                    <span class="time">10:00</span>
+                                    <span class="event">3rd Place Matches</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">13:00</span>
+                                    <span class="event">CS2 Grand Final</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">16:00</span>
+                                    <span class="event">Valorant Grand Final</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">19:00</span>
+                                    <span class="event">PUBG Mobile Grand Final</span>
+                                </div>
+                                <div class="schedule-item">
+                                    <span class="time">21:30</span>
+                                    <span class="event">Closing Ceremony & Awards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="rules" class="tab-content">
+                    <div class="rules-section">
+                        <div class="rule-category">
+                            <h3>🎮 General Rules</h3>
+                            <ul>
+                                <li>All players must be 16+ years old</li>
+                                <li>Valid ID required for registration</li>
+                                <li>No cheating or hacking allowed</li>
+                                <li>Professional conduct required</li>
+                                <li>Tournament officials decisions are final</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rule-category">
+                            <h3>💻 Technical Requirements</h3>
+                            <ul>
+                                <li>Bring your own peripherals (mouse, keyboard, headset)</li>
+                                <li>PCs provided by tournament organizers</li>
+                                <li>Internet connection: 1Gbps dedicated</li>
+                                <li>Backup power systems available</li>
+                                <li>Technical support team on-site</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rule-category">
+                            <h3>🏆 Prize Distribution</h3>
+                            <ul>
+                                <li>Prizes paid within 30 days of tournament</li>
+                                <li>Tax deductions apply as per local laws</li>
+                                <li>Winners must provide bank details</li>
+                                <li>Sponsor prizes may have additional requirements</li>
+                                <li>Streaming revenue sharing for top 3</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="prizes" class="tab-content">
+                    <div class="prize-details">
+                        <div class="prize-tier">
+                            <h3>🥇 First Place - $20,000</h3>
+                            <div class="prize-items">
+                                <span>💰 $15,000 Cash Prize</span>
+                                <span>🏆 Championship Trophy</span>
+                                <span>🎮 Gaming Sponsorship Deal</span>
+                                <span>📱 Latest Gaming Phone</span>
+                                <span>🎯 Pro Team Invitation</span>
+                            </div>
+                        </div>
+                        
+                        <div class="prize-tier">
+                            <h3>🥈 Second Place - $15,000</h3>
+                            <div class="prize-items">
+                                <span>💰 $10,000 Cash Prize</span>
+                                <span>🥈 Silver Medal</span>
+                                <span>🎮 Gaming Gear Package</span>
+                                <span>📱 High-end Headset</span>
+                                <span>🎯 Tournament Points</span>
+                            </div>
+                        </div>
+                        
+                        <div class="prize-tier">
+                            <h3>🥉 Third Place - $10,000</h3>
+                            <div class="prize-items">
+                                <span>💰 $7,000 Cash Prize</span>
+                                <span>🥉 Bronze Medal</span>
+                                <span>🎮 Gaming Mouse & Keyboard</span>
+                                <span>📱 Gaming Merchandise</span>
+                                <span>🎯 Certificate of Achievement</span>
+                            </div>
+                        </div>
+                        
+                        <div class="prize-tier">
+                            <h3>🏅 4th-10th Place - $5,000</h3>
+                            <div class="prize-items">
+                                <span>💰 $500 Cash Prize Each</span>
+                                <span>🏅 Participation Certificate</span>
+                                <span>🎮 Discount Coupons</span>
+                                <span>📱 Tournament T-shirt</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="games-section">
+            <div class="section-header">
+                <h2 class="section-title">Featured Games</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="games-carousel">
+                <div class="game-card active">
+                    <div class="game-image pubg-bg"></div>
+                    <div class="game-info">
+                        <h3>PUBG Mobile</h3>
+                        <p>Battle Royale Excellence</p>
+                        <div class="game-stats">
+                            <span>📱 Mobile</span>
+                            <span>👥 Squad</span>
+                            <span>💰 $15,000 Prize</span>
+                        </div>
+                        <div class="game-details">
+                            <h4>Tournament Details</h4>
+                            <ul>
+                                <li>🎯 4-player squads</li>
+                                <li>🗺️ Erangel, Miramar, Sanhok</li>
+                                <li>⚡ 3 matches per round</li>
+                                <li>🏆 Top 16 teams qualify</li>
+                                <li>📱 TPP & FPP modes</li>
+                            </ul>
+                            <div class="game-requirements">
+                                <h5>Requirements:</h5>
+                                <span>Android 8.0+ / iOS 12+</span>
+                                <span>2GB RAM minimum</span>
+                                <span>Stable internet connection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image cs2-bg"></div>
+                    <div class="game-info">
+                        <h3>Counter-Strike 2</h3>
+                        <p>Tactical FPS Mastery</p>
+                        <div class="game-stats">
+                            <span>💻 PC</span>
+                            <span>👥 5v5</span>
+                            <span>💰 $20,000 Prize</span>
+                        </div>
+                        <div class="game-details">
+                            <h4>Tournament Details</h4>
+                            <ul>
+                                <li>🎯 5v5 competitive mode</li>
+                                <li>🗺️ Dust2, Mirage, Inferno</li>
+                                <li>⚡ MR12 format</li>
+                                <li>🏆 32 teams maximum</li>
+                                <li>🎮 Valve official servers</li>
+                            </ul>
+                            <div class="game-requirements">
+                                <h5>Requirements:</h5>
+                                <span>Steam account required</span>
+                                <span>CS2 purchased & installed</span>
+                                <span>PC provided at venue</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image valorant-bg"></div>
+                    <div class="game-info">
+                        <h3>Valorant</h3>
+                        <p>Strategic Shooter</p>
+                        <div class="game-stats">
+                            <span>💻 PC</span>
+                            <span>👥 5v5</span>
+                            <span>💰 $10,000 Prize</span>
+                        </div>
+                        <div class="game-details">
+                            <h4>Tournament Details</h4>
+                            <ul>
+                                <li>🎯 5v5 competitive mode</li>
+                                <li>🗺️ Haven, Bind, Split</li>
+                                <li>⚡ Best of 3 series</li>
+                                <li>🏆 24 teams maximum</li>
+                                <li>🎮 Riot Games servers</li>
+                            </ul>
+                            <div class="game-requirements">
+                                <h5>Requirements:</h5>
+                                <span>Riot account required</span>
+                                <span>Valorant installed</span>
+                                <span>Rank: Diamond+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image lol-bg"></div>
+                    <div class="game-info">
+                        <h3>League of Legends</h3>
+                        <p>MOBA Championship</p>
+                        <div class="game-stats">
+                            <span>💻 PC</span>
+                            <span>👥 5v5</span>
+                            <span>💰 $3,000 Prize</span>
+                        </div>
+                        <div class="game-details">
+                            <h4>Tournament Details</h4>
+                            <ul>
+                                <li>🎯 Summoner's Rift</li>
+                                <li>🗺️ Tournament draft mode</li>
+                                <li>⚡ Best of 3 series</li>
+                                <li>🏆 16 teams maximum</li>
+                                <li>🎮 Latest patch version</li>
+                            </ul>
+                            <div class="game-requirements">
+                                <h5>Requirements:</h5>
+                                <span>Riot account required</span>
+                                <span>LoL installed</span>
+                                <span>Level 30+ account</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-image dota2-bg"></div>
+                    <div class="game-info">
+                        <h3>Dota 2</h3>
+                        <p>Strategic MOBA</p>
+                        <div class="game-stats">
+                            <span>💻 PC</span>
+                            <span>👥 5v5</span>
+                            <span>💰 $2,000 Prize</span>
+                        </div>
+                        <div class="game-details">
+                            <h4>Tournament Details</h4>
+                            <ul>
+                                <li>🎯 Captains mode</li>
+                                <li>🗺️ All standard maps</li>
+                                <li>⚡ Best of 3 series</li>
+                                <li>🏆 8 teams maximum</li>
+                                <li>🎮 Current tournament version</li>
+                            </ul>
+                            <div class="game-requirements">
+                                <h5>Requirements:</h5>
+                                <span>Steam account required</span>
+                                <span>Dota 2 installed</span>
+                                <span>Matchmaking rank required</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-highlights">
+                <h3>🎮 Game Highlights</h3>
+                <div class="highlight-grid">
+                    <div class="highlight-card">
+                        <h4>🏆 Most Popular</h4>
+                        <p>PUBG Mobile - 65 players registered</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>💰 Highest Prize</h4>
+                        <p>Counter-Strike 2 - $20,000 prize pool</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>🌍 International</h4>
+                        <p>15 countries represented</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h4>📺 Live Stream</h4>
+                        <p>All games broadcasted live</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="section-header">
+                <h2 class="section-title">Tournament Statistics</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Registration Progress</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <p>192 of 256 players registered</p>
+                    <div class="registration-details">
+                        <span>📊 75% Complete</span>
+                        <span>⏰ 10 days left</span>
+                        <span>🔥 64 spots remaining</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Game Distribution</h3>
+                    <div class="chart-container">
+                        <canvas id="gameChart"></canvas>
+                    </div>
+                    <div class="chart-legend">
+                        <span>📱 PUBG: 65 players</span>
+                        <span>💻 CS2: 48 players</span>
+                        <span>⚔️ Valorant: 35 players</span>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <h3>Prize Distribution</h3>
+                    <div class="prize-breakdown">
+                        <div class="prize-item">
+                            <span class="position">1st</span>
+                            <span class="amount">$20,000</span>
+                        </div>
+                        <div class="prize-item">
+                            <span class="position">2nd</span>
+                            <span class="amount">$15,000</span>
+                        </div>
+                        <div class="prize-item">
+                            <span class="position">3rd</span>
+                            <span class="amount">$10,000</span>
+                        </div>
+                        <div class="prize-item">
+                            <span class="position">4-10th</span>
+                            <span class="amount">$5,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="extended-stats">
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <h4>🌍 Geographic Distribution</h4>
+                        <div class="geo-stats">
+                            <div class="geo-item">
+                                <span class="country">🇺🇿 Uzbekistan</span>
+                                <span class="players">89 players</span>
+                            </div>
+                            <div class="geo-item">
+                                <span class="country">🇰🇿 Kazakhstan</span>
+                                <span class="players">34 players</span>
+                            </div>
+                            <div class="geo-item">
+                                <span class="country">🇷🇺 Russia</span>
+                                <span class="players">28 players</span>
+                            </div>
+                            <div class="geo-item">
+                                <span class="country">🇹🇯 Tajikistan</span>
+                                <span class="players">21 players</span>
+                            </div>
+                            <div class="geo-item">
+                                <span class="country">🌍 Others</span>
+                                <span class="players">20 players</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-box">
+                        <h4>📊 Skill Level Distribution</h4>
+                        <div class="skill-stats">
+                            <div class="skill-item">
+                                <span class="level">🏆 Professional</span>
+                                <span class="count">12 players</span>
+                            </div>
+                            <div class="skill-item">
+                                <span class="level">💎 Diamond</span>
+                                <span class="count">45 players</span>
+                            </div>
+                            <div class="skill-item">
+                                <span class="level">🥈 Platinum</span>
+                                <span class="count">78 players</span>
+                            </div>
+                            <div class="skill-item">
+                                <span class="level">🥉 Gold</span>
+                                <span class="count">57 players</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <h4>📱 Platform Distribution</h4>
+                        <div class="platform-chart">
+                            <div class="platform-item">
+                                <div class="platform-bar" style="width: 73%"></div>
+                                <span>💻 PC (73%)</span>
+                            </div>
+                            <div class="platform-item">
+                                <div class="platform-bar" style="width: 27%"></div>
+                                <span>📱 Mobile (27%)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-box">
+                        <h4>🏅 Expected Outcomes</h4>
+                        <div class="outcome-stats">
+                            <div class="outcome-item">
+                                <span class="metric">📺 Live Viewers</span>
+                                <span class="value">100,000+</span>
+                            </div>
+                            <div class="outcome-item">
+                                <span class="metric">🎮 Total Matches</span>
+                                <span class="value">156</span>
+                            </div>
+                            <div class="outcome-item">
+                                <span class="metric">⏱️ Total Hours</span>
+                                <span class="value">72</span>
+                            </div>
+                            <div class="outcome-item">
+                                <span class="metric">🌍 Countries</span>
+                                <span class="value">15</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="register" class="register-section">
+            <div class="section-header">
+                <h2 class="section-title">Player Registration</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="register-container">
+                <div class="register-form">
+                    <h3>Join the Tournament</h3>
+                    <form id="registrationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="playerName">Player Name *</label>
+                                <input type="text" id="playerName" name="playerName" required placeholder="Enter your gaming name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="realName">Full Name *</label>
+                                <input type="text" id="realName" name="realName" required placeholder="Your full legal name">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="+998 XX XXX XX XX">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age *</label>
+                                <input type="number" id="age" name="age" min="16" max="50" required placeholder="16+ years required">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <select id="country" name="country" required>
+                                    <option value="">Select your country</option>
+                                    <option value="UZ">🇺🇿 Uzbekistan</option>
+                                    <option value="KZ">🇰🇿 Kazakhstan</option>
+                                    <option value="RU">🇷🇺 Russia</option>
+                                    <option value="TJ">🇹🇯 Tajikistan</option>
+                                    <option value="KG">🇰🇬 Kyrgyzstan</option>
+                                    <option value="OTHER">🌍 Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="game">Primary Game *</label>
+                                <select id="game" name="game" required>
+                                    <option value="">Select your primary game</option>
+                                    <option value="pubg">📱 PUBG Mobile</option>
+                                    <option value="cs2">💻 Counter-Strike 2</option>
+                                    <option value="valorant">⚔️ Valorant</option>
+                                    <option value="lol">🏆 League of Legends</option>
+                                    <option value="dota2">🛡️ Dota 2</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="skillLevel">Skill Level *</label>
+                                <select id="skillLevel" name="skillLevel" required>
+                                    <option value="">Select your skill level</option>
+                                    <option value="beginner">🥉 Beginner</option>
+                                    <option value="gold">🥇 Gold</option>
+                                    <option value="platinum">💎 Platinum</option>
+                                    <option value="diamond">💎 Diamond</option>
+                                    <option value="professional">🏆 Professional</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="team">Team Name</label>
+                                <input type="text" id="team" name="team" placeholder="Your team name (if applicable)">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="experience">Experience (years)</label>
+                                <input type="number" id="experience" name="experience" min="0" max="20" placeholder="Years playing competitively">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gameId">Game ID/Username *</label>
+                            <input type="text" id="gameId" name="gameId" required placeholder="Your in-game username">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="accommodation">Accommodation Needed?</label>
+                            <select id="accommodation" name="accommodation">
+                                <option value="no">No, I'll arrange my own</option>
+                                <option value="yes">Yes, I need tournament accommodation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="comments">Additional Comments</label>
+                            <textarea id="comments" name="comments" rows="3" placeholder="Any special requirements or questions..."></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span>I agree to the tournament rules and terms *</span>
+                            </label>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <span>Send me tournament updates via email</span>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="register-btn">
+                            Register Now
+                            <span class="btn-pulse"></span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="recent-registrations">
+                    <h3>Recent Players</h3>
+                    <div id="playersList" class="players-list">
+                        <div class="player-item">
+                            <span class="player-name">Rihistilla Abdurazzoq</span>
+                            <span class="player-game">PUBG Mobile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cyber Sports Tournament</h3>
+                    <p>The ultimate gaming championship in Central Asia</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: info@cybersports.uz</p>
+                    <p>Phone: +998 90 123 45 67</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cyber Sports Tournament. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
